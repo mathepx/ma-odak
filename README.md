@@ -51,7 +51,7 @@ flutter test && flutter analyze
 
 ## Yol haritası
 
-1. ✅ Çekirdek: yöntemler, ensō, işler, masa modu, sesler, kronometre ve zamanlayıcı, kilit ekranı bildirimi
+1. Çekirdek: yöntemler, ensō, işler, masa modu, sesler, kronometre ve zamanlayıcı, kilit ekranı bildirimi
 2. Canlı duvar kâğıdı (ensō ana ekranda), ekran koruyucu (şarjda masa saati), ana ekran widget'ı
 3. Alarm
 4. Haftalık gözden geçirme, haftalarla hayat görünümü, kimlik ("her gün çalışan biriyim")
